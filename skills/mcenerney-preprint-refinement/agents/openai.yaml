@@ -1,0 +1,4 @@
+interface:
+  display_name: "McEnerney Preprint Refinement · Public Edition"
+  short_description: "Refine English manuscripts while preserving claims and voice"
+  default_prompt: "Use $mcenerney-preprint-refinement to refine the English in this draft. Preserve the scope of each claim and my voice."

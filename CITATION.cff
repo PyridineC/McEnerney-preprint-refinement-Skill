@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this skill in your work, please cite this version and acknowledge the writing scholarship separately."
+type: software
+title: "McEnerney Preprint Refinement Skill, Public Edition"
+authors:
+  - name: "PyridineC"
+version: "1.0.0"
+date-released: "2026-12-26"
+repository-code: "https://github.com/PyridineC/McEnerney-preprint-refinement-Skill"
+license-url: "https://github.com/PyridineC/McEnerney-preprint-refinement-Skill/blob/main/NOTICE.md"
+abstract: "An independent editing skill for English research manuscripts. It supports full drafts, selected passages and read-only diagnostics while preserving scientific claims and authorial voice."
+keywords:
+  - academic writing
+  - editing
+  - agent skills
+  - LaTeX
